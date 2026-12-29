@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1e1b4b" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="670" cy="120" r="140" fill="#ffffff" opacity="0.35"/>
+  <circle cx="130" cy="490" r="110" fill="#818cf8" opacity="0.2"/>
+  <g transform="translate(265, 85)" filter="url(#shadow)">
+    <rect width="270" height="430" rx="28" fill="url(#body)"/>
+    <rect x="24" y="28" width="222" height="92" rx="12" fill="url(#screen)" stroke="#334155" stroke-width="3"/>
+    <text x="40" y="64" font-family="monospace" font-size="18" fill="#065f46" opacity="0.8">sin(π/3) + √3</text>
+    <text x="230" y="102" font-family="monospace" font-size="28" font-weight="bold" fill="#064e3b" text-anchor="end">2.598</text>
+    <text x="135" y="148" font-family="sans-serif" font-size="13" font-weight="bold" fill="#94a3b8" text-anchor="middle" letter-spacing="2">FX-991EX</text>
+    <g fill="#334155">
+      <rect x="28" y="168" width="44" height="32" rx="8"/>
+      <rect x="85" y="168" width="44" height="32" rx="8"/>
+      <rect x="142" y="168" width="44" height="32" rx="8"/>
+      <rect x="199" y="168" width="44" height="32" rx="8"/>
+    </g>
+    <g fill="#475569">
+      <rect x="28" y="218" width="46" height="36" rx="8"/>
+      <rect x="86" y="218" width="46" height="36" rx="8"/>
+      <rect x="144" y="218" width="46" height="36" rx="8"/>
+      <rect x="202" y="218" width="41" height="36" rx="8" fill="#f59e0b"/>
+      <rect x="28" y="266" width="46" height="36" rx="8"/>
+      <rect x="86" y="266" width="46" height="36" rx="8"/>
+      <rect x="144" y="266" width="46" height="36" rx="8"/>
+      <rect x="202" y="266" width="41" height="36" rx="8" fill="#6366f1"/>
+      <rect x="28" y="314" width="46" height="36" rx="8"/>
+      <rect x="86" y="314" width="46" height="36" rx="8"/>
+      <rect x="144" y="314" width="46" height="36" rx="8"/>
+      <rect x="202" y="314" width="41" height="36" rx="8" fill="#6366f1"/>
+      <rect x="28" y="362" width="104" height="36" rx="8"/>
+      <rect x="144" y="362" width="46" height="36" rx="8"/>
+      <rect x="202" y="362" width="41" height="36" rx="8" fill="#10b981"/>
+    </g>
+  </g>
+</svg>

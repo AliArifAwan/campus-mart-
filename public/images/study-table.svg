@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffedd5"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="50%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#431407" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="140" cy="120" r="120" fill="#ffffff" opacity="0.4"/>
+  <g transform="translate(130, 190)" filter="url(#shadow)">
+    <!-- Lamp -->
+    <rect x="75" y="-65" width="10" height="65" fill="#334155"/>
+    <path d="M55 -65 L105 -65 L125 -35 L35 -35 Z" fill="#1e293b"/>
+    <ellipse cx="80" cy="-35" rx="30" ry="6" fill="#fef08a"/>
+    <!-- Laptop -->
+    <rect x="210" y="-75" width="130" height="75" rx="6" fill="#1e293b"/>
+    <rect x="218" y="-67" width="114" height="59" rx="3" fill="#60a5fa" opacity="0.8"/>
+    <rect x="195" y="-6" width="160" height="8" rx="4" fill="#475569"/>
+    <!-- Table top -->
+    <rect x="0" y="0" width="540" height="32" rx="8" fill="url(#wood)"/>
+    <!-- Legs -->
+    <rect x="28" y="32" width="24" height="230" rx="4" fill="#78350f"/>
+    <rect x="488" y="32" width="24" height="230" rx="4" fill="#78350f"/>
+    <!-- Drawer -->
+    <rect x="315" y="32" width="173" height="90" rx="4" fill="#92400e"/>
+    <rect x="330" y="45" width="143" height="62" rx="6" fill="#b45309"/>
+    <rect x="380" y="72" width="44" height="8" rx="4" fill="#fde68a"/>
+  </g>
+</svg>
